@@ -26,13 +26,13 @@ usc-tlab organization.
 descriptive name without space (e.g. PRL-eye-movements) and an intelligible 
 description. Do not initialize a README.  
 2) On you local machine, issue the following commands:  
-`cd <my project>  `
-`git init  `
-`git add .  ## notice the period  `
-`git commit -a -m "Initial commit. v0.1. Have all the pieces, tested with Dataset 1"  `
-`git remote add origin https://github.com/usc-tlab/<name of the repo created in Step 1>  `
-`git remote -v ## just to double check if the remote has been set up correctly  `
-`git push -u origin master  `
+    cd <my project>
+    git init
+    git add .  ## notice the period
+    git commit -a -m "Initial commit. v0.1. Have all the pieces, tested with Dataset 1
+    git remote add origin https://github.com/usc-tlab/<name of the repo created in Step 1>
+    git remote -v ## just to double check if the remote has been set up correctly
+    git push -u origin master
 
 ## :: Keep the GitHub repo up-to-date
 1) Work in <my project> as you would normally do.
