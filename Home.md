@@ -14,26 +14,25 @@ To get as close to the ideal as possible.
 ## :: Terminologies
 "repo" -- repository  
 "local" -- the computer you are developing, testing, and running the code  
-"remote" -- anywhere but "local", usually referring to a repo sitting on GitHub 
-or a Git server  
+"remote" -- anywhere but "local", usually referring to a repo sitting on GitHub or a Git server  
 <something> -- non-verbatum description that needs to be replaced by a string 
 
 ## :: Create a GitHub repository (repo) from an existing project
 -1) Install git (https://git-scm.com) on your local machine and learn to 
-use it for revision control. [Mac OSX Developer Tools include git.]
+use it for revision control. [Mac OSX Developer Tools include git.]  
 0) Sign up for a GitHub account (free) and ask Bosco to add you to the 
-usc-tlab organization.
+usc-tlab organization.  
 1) Create an empty repo GitHub in the usc-tlab organization. Give it a 
 descriptive name without space (e.g. PRL-eye-movements) and an intelligible 
-description. Do not initialize a README.
-2) On you local machine, issue the following commands:
-cd <my project>
-git init
-git add .  ## notice the period
-git commit -a -m "Initial commit. v0.1. Have all the pieces, tested with Dataset 1"
-git remote add origin https://github.com/usc-tlab/<name of the repo created in Step 1>
-git remote -v ## just to double check if the remote has been set up correctly
-git push -u origin master
+description. Do not initialize a README.  
+2) On you local machine, issue the following commands:  
+cd <my project>  
+git init  
+git add .  ## notice the period  
+git commit -a -m "Initial commit. v0.1. Have all the pieces, tested with Dataset 1"  
+git remote add origin https://github.com/usc-tlab/<name of the repo created in Step 1>  
+git remote -v ## just to double check if the remote has been set up correctly  
+git push -u origin master  
 
 ## :: Keep the GitHub repo up-to-date
 1) Work in <my project> as you would normally do.
