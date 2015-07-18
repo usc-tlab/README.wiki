@@ -15,7 +15,7 @@ To get as close to the ideal as possible.
 "repo" -- repository  
 "local" -- the computer you are developing, testing, and running the code  
 "remote" -- anywhere but "local", usually referring to a repo sitting on GitHub or a Git server  
-\<something\> -- non-verbatum description that needs to be replaced by a string 
+\<something\> -- non-verbatum description that needs to be replaced by a string without space
 
 ## Create a GitHub repository (repo) from an existing project
 -1) Install git (https://git-scm.com) on your local machine and learn to 
