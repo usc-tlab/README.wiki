@@ -29,18 +29,18 @@ description. Do not initialize a README.
     `cd <my project>`  
     `git init`  
     `git add .  ## notice the period`  
-    `git commit -a -m "Initial commit. v0.1. Have all the pieces, tested with Dataset 1`  
+    `git commit -a -m "v0.1. Have all the pieces, tested with Dataset 1"`  
     `git remote add origin https://github.com/usc-tlab/<name of the repo created in Step 1>`  
     `git remote -v ## just to double check if the remote has been set up correctly`  
     `git push -u origin master`  
 
 ## :: Keep the GitHub repo up-to-date
-1) Work in <my project> as you would normally do.
-2) When you are ready to release the next version, issue the following commands:
-cd <my project>
-git add .  ## to make sure all the new files are tracked and staged
-git commit -a -m "v1.0 tested with 3 datasets"
-git push -u origin master
+1) Work in <my project> as you would normally do.  
+2) When you are ready to release the next version, issue the following commands:  
+    `cd <my project>`  
+    `git add .  ## to make sure all the new files are tracked and staged`  
+    `git commit -a -m "v1.0 tested with 3 datasets"`  
+    `git push -u origin master`
 
 ## :: Use a GitHub (tlab or otherwise) repo in your own project
 1) Log in to GitHub as you and find the repo of interest.
