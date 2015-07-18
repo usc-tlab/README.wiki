@@ -58,4 +58,20 @@ of the parent repo will take care of the merging and may ask you to resolve
 any conflicts (because the parent repo may have gone through updates while 
 you are working on the fork).
 
+## Git and GitHub
+Git is independent of GitHub (but not vice versa). If you have not been using git in your day-to-day
+coding, you should! The best part of git is that it does not get into your way. If you prefer, you can keep
+your current coding style, however (un)sophisticated it is.  And whenever you feel like to take a 
+snapshot of the your code tree before you go on an coding adventure (so that you can rollback if needed), 
+you can say at the top level of your code directory:   
+    `git add .`  
+    `git commit -a -m "some note to remind you about this snapshot"`   
+But of course, you also need to initialize git for this code tree, if you have not already done so, 
+(git will create a few hidden directories/files) by saying while you are in the top-level directory:  
+    `git init`  
+    `git add .`  
+    `git commit -a -m "First-ever snapshot"`   
+If you adventure fails and you want to go back (now you really have the incentive to learn git), there 
+are plenty of ways to find your way back.  
 
+The web is full of git tutorials. Whatever is your learning style, there is one made for you!
