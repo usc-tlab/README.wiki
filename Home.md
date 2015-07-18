@@ -46,7 +46,7 @@ description. Do not initialize a README.
 1) Log in to GitHub as you and find the repo of interest.  
 2) Fork the repo to your own GitHub, not the usc-tlab organization.  
 3) Go to your local computer and issue this command:  
-`git clone https://github.com/<your github username>/<name of the forked repo> <new directory name>`
+`git clone https://github.com/<your github username>/<name of the forked repo> <new directory name>`  
 4) cd to <new directory name> and start working!  
 5) Make full use of git on your local machine while you code. You do not 
 need to push every (local) commits.  
