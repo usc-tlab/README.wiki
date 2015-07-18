@@ -2,7 +2,7 @@
 Every published figure, table, statistical statement is linked to the code and raw 
 data that generated them.
 
-# ==Proctice==
+# ==Practice==
 To get as close to the ideal as possible.
 
 # ==Repository on GitHub==
@@ -12,10 +12,10 @@ To get as close to the ideal as possible.
 
 # ==How to==
 ## :: Terminologies
-"repo" -- repository
-"local" -- the computer you are developing, testing, and running the code
+"repo" -- repository  
+"local" -- the computer you are developing, testing, and running the code  
 "remote" -- anywhere but "local", usually referring to a repo sitting on GitHub 
-or a Git server
+or a Git server  
 <something> -- non-verbatum description that needs to be replaced by a string 
 
 ## :: Create a GitHub repository (repo) from an existing project
