@@ -71,7 +71,7 @@ But of course, you also need to initialize git for this code tree, if you have n
     `git init`  
     `git add .`  
     `git commit -a -m "First-ever snapshot"`   
-If you adventure fails and you want to go back (now you really have the incentive to learn git), there 
+If your adventure fails and you want to go back (now you really have the incentive to learn git), there 
 are plenty of ways to find your way back.  
 
 The web is full of git tutorials. Whatever is your learning style, there is one made for you!
